@@ -1,6 +1,0 @@
-[
-    {
-        "merged": "com.aeris.walletsync.app-release-23:/xml_accessibility_config.xml.flat",
-        "source": "com.aeris.walletsync.app-main-24:/xml/accessibility_config.xml"
-    }
-]
